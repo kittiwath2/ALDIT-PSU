@@ -1,0 +1,17 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+
+# Local audit data and generated reports (may contain confidential records)
+.audit_workspace/
+reports/
+
+# Machine-specific database connection profiles
+server_profiles.json
+
+# Local environment and editor files
+.env
+.venv/
+venv/
+.vscode/
+.idea/

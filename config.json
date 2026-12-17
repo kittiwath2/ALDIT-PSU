@@ -1,0 +1,20 @@
+{
+  "privacy_controls": {
+    "pii_blacklist_keywords": [
+      "DEPTACCOUNT_NAME", "DEPTACCOUNT_NO", "MEMBER_NO", "LOANCONTRACT_NO",
+      "MEMB_NAME", "MEMB_SURNAME", "BIRTH_DATE", "SEX", "PRENAME_CODE",
+      "name", "email", "phone", "address", "password"
+    ]
+  },
+  "audit_scope": {
+    "allowed_tables_whitelist": ["DPDEPTMASTER", "LNCONTMASTER", "MBMEMBMASTER"],
+    "target_accounting_columns": [
+      "BOOK_BALANCE", "DEPTMONTH_AMT", "DEPTTYPE_CODE", "DEPTOPEN_DATE",
+      "DEPTCLOSE_DATE", "DEPTMONTH_STATUS", "DEPTCLOSE_STATUS", "LOANTYPE_CODE",
+      "LOANREQUEST_AMT", "LOANAPPROVE_DATE", "LOANAPPROVE_AMT", "PAYMENT_STATUS",
+      "PRINCIPAL_BALANCE", "LOANOBJECTIVE_CODE", "CONTRACT_STATUS", "MEMBER_DATE",
+      "MEMBTYPE_CODE", "MEMBGROUP_CODE", "RESIGN_STATUS", "RESIGN_DATE",
+      "RESIGNCAUSE_CODE", "DEAD_STATUS", "DEAD_DATE"
+    ]
+  }
+}
